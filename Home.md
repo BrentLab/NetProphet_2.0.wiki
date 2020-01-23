@@ -29,7 +29,8 @@ Restart the terminal.
 4. Install brew & gawk:  
 	`$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`   
 	`$ sudo chown -R $(whoami) /usr/local/share/man/man8`  
-	`$ brew install gawk`  
+	`$ brew install gawk`
+        `$ brew install pcre` 
 
 5. Install dependencies:  
     a. Install gfortran-6.1.pkg from: https://cloud.r-project.org/bin/macosx/tools/gfortran-6.1.pkg  
