@@ -53,11 +53,8 @@ Restart the terminal.
   
 6. Install custom R packages:  
 `$ cd $NETPROPHET2_DIR/SRC/R_pkgs`  
-`$ R`  
-`$ > install.packages("BayesTree_0.3-1.3.tar.gz")`  
-`$ > install.packages("lars_0.9-8.tar.gz”)`  
-`$ > q()`  
-`$> save workspace? Y`  
+`$ R CMD INSTALL BayesTree_0.3-1.3.tar.gz"`  
+`$ R CMD INSTALL lars_0.9-8.tar.gz”`  
   
 7. Setup Environment variables:  
 Open ~/.bash_profile (for macOS Catalina, ~/.zsh_profile) and add the following:  
