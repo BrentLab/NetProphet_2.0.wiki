@@ -6,6 +6,7 @@ This wiki will help you setup and run NetProphet2 on your local machine (Mac or 
 ## Installing on MacOS using Conda
 
 1. Install Conda:  
+(If you already have Anaconda or Miniconda installed, you can skip this step)
 Install miniconda3 (64bit) for Mac from https://conda.io.  
 After installation, for MacOS Catalina:  
     `$ source ~/opt/miniconda3/bin/activate`  
@@ -28,7 +29,7 @@ Restart the terminal.
 
 4. Install brew & gawk:  
 	`$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`   
-	`$ sudo chown -R $(whoami) /usr/local/share/man/man8`  
+	`$ sudo chown -R $(whoami) /usr/local/share/man/*`  
 	`$ brew install gawk`
         `$ brew install pcre` 
 
@@ -57,7 +58,7 @@ Restart the terminal.
 `$ R CMD INSTALL lars_0.9-8.tar.gz`  
   
 7. Setup Environment variables:  
-Open ~/.bash_profile (for macOS Catalina, ~/.zsh_profile) and add the following:  
+Open ~/.bash_profile (or ~/.zsh_profile for MacOS Catalina) and add the following:  
 > NETPROPHET2_DIR=[your path to NetProphet_2.0 dir]  
 > export NETPROPHET2_DIR  
   
@@ -73,7 +74,7 @@ Open ~/.bash_profile (for macOS Catalina, ~/.zsh_profile) and add the following:
 > export PATH=$NETPROPHET2_DIR:$MEME_BIN:$MEME_LIB:$FIREDIR:$PATH
 
 Save it.   
-Then execute `$ source ~/.bash_profile`  (or ~/.zsh_profile on Catalina)   
+Then execute `$ source ~/.bash_profile`  (or ~/.zsh_profile for MacOS Catalina)   
   
 Start NetProphet: `$ NetProphet2 -s -f config.json`  
 
