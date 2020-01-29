@@ -1,6 +1,8 @@
+**Introduction**: _We use Conda to manage the list of dependencies required for NetProphet, as well as specific versions of R and Python needed for execution. This provides an equivalent of virtual environment that can be loaded or unloaded on demand in order to prevent clashing with your other projects, or with other environments on a shared cluster._  
 
+If you already have either Anaconda or Miniconda installed, you can skip the first step.
+  
 1. Install Conda:  
-(If you already have Anaconda or Miniconda installed, you can skip this step).  
 Install miniconda3 (64bit) for Mac from https://conda.io.  
 After installation, for MacOS Catalina:  
     `$ source ~/opt/miniconda3/bin/activate`  
