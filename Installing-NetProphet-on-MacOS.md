@@ -1,4 +1,3 @@
-## Installing NetProphet on MacOS
 
 1. Install Conda:  
 (If you already have Anaconda or Miniconda installed, you can skip this step).  
