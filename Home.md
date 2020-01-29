@@ -6,7 +6,7 @@ This wiki will help you setup and run NetProphet2 on your local machine (Mac or 
 ## Installing on MacOS using Conda
 
 1. Install Conda:  
-(If you already have Anaconda or Miniconda installed, you can skip this step)
+(If you already have Anaconda or Miniconda installed, you can skip this step).  
 Install miniconda3 (64bit) for Mac from https://conda.io.  
 After installation, for MacOS Catalina:  
     `$ source ~/opt/miniconda3/bin/activate`  
