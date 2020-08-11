@@ -57,7 +57,7 @@ $ R CMD INSTALL lars_0.9-8.tar.gz
   
 ### 6. Setup Environment variables:  
 Open `~/.profile` and add the following:  
-```
+```bash
 NETPROPHET2_DIR=<your_path_to_NetProphet_2.0_dir>  
 export NETPROPHET2_DIR  
 MEME_BIN=$NETPROPHET2_DIR/SRC/meme/bin  
