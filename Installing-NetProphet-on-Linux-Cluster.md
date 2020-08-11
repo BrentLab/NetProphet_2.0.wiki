@@ -90,5 +90,3 @@ export PATH=$NETPROPHET2_DIR:$MEME_BIN:$MEME_LIB:$FIREDIR:$PATH
 
 Save it.   
 Then execute `$ source ~/.profile`.   
-  
-Start NetProphet: `$ NetProphet2 -s -f config.json`  
