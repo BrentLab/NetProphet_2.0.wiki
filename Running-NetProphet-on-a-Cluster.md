@@ -1,8 +1,8 @@
 Let's run NetProphet 2.0 in parallel processing mode on your HPC cluster. Execute this in command line (with the option to receiving email notifications for success/failure):
 
 ```
-cd ${NETPROPHET2_DIR}
-sbatch [--mail-type=END,FAIL --mail-user=<your_email>] NetProphet2 -f <config_file>
+$ cd ${NETPROPHET2_DIR}
+$ sbatch [--mail-type=END,FAIL --mail-user=<your_email>] NetProphet2 -f <config_file>
 ```
 
 Once executed, a job has been submitted to the SLURM manager. You will see following messages that monitor the progress in `LOG/NetProphet2_masterlog_*`:
