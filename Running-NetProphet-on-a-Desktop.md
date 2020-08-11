@@ -1,4 +1,4 @@
-Run NetProphet 2.0 in serial processing mode using `-s` flag (for serial). Execute this in command line:
+Let's run NetProphet 2.0 in serial processing mode using `-s` flag (for serial). Execute this in command line:
 
 ```
 $ cd ${NETPROPHET2_DIR}
@@ -9,7 +9,7 @@ Then you will see following messages that monitor the progress:
 
 ```
 Unlocking working directory.
-Provided cores: 2
+Provided cores: 1
 Rules claiming more threads will be scaled down.
 Job counts:
 	count	jobs
