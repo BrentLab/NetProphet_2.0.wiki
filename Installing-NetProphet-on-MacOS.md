@@ -72,7 +72,7 @@ $ R CMD INSTALL lars_0.9-8.tar.gz
   
 ### 7. Setup Environment variables:  
 Open `~/.bash_profile` (or `~/.zsh_profile` for MacOS Catalina) and add the following:  
-```
+```bash
 NETPROPHET2_DIR=[your path to NetProphet_2.0 dir]  
 export NETPROPHET2_DIR  
 MEME_BIN=$NETPROPHET2_DIR/SRC/meme/bin  
