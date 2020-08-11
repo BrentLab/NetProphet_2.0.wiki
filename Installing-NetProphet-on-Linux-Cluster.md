@@ -53,15 +53,15 @@ c. If openmpi is available in your SLURM, check the version by executing `$ modu
 
 If not available, install openmpi library:
 ```
-wget https://download.open-mpi.org/release/open-mpi/v1.8/openmpi-1.8.8.tar.gz
-tar -zxvf openmpi-1.8.8.tar.gz
-cp configure.sh openmpi-1.8.8
-cd openmpi-1.8.8
-chmod 755 configure.sh
-apt-get install g++ libc6-dev make
-./configure.sh
-make 
-make install
+$ wget https://download.open-mpi.org/release/open-mpi/v1.8/openmpi-1.8.8.tar.gz
+$ tar -zxvf openmpi-1.8.8.tar.gz
+$ cp configure.sh openmpi-1.8.8
+$ cd openmpi-1.8.8
+$ chmod 755 configure.sh
+$ apt-get install g++ libc6-dev make
+$ ./configure.sh
+$ make 
+$ make install
 ```
   
 ### 5. Install custom R packages:  
