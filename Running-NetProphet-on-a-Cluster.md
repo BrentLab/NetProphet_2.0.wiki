@@ -5,7 +5,7 @@ cd ${NETPROPHET2_DIR}
 sbatch [--mail-type=END,FAIL --mail-user=<your_email>] NetProphet2 -f <config_file>
 ```
 
-Then you will see following messages that monitor the progress:
+Once executed, a job has been submitted to the SLURM manager. You will see following messages that monitor the progress in `LOG/NetProphet2_masterlog_*`:
 
 ```
 Unlocking working directory.
