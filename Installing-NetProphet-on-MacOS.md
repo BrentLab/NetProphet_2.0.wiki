@@ -85,6 +85,4 @@ export PATH=$NETPROPHET2_DIR:$MEME_BIN:$MEME_LIB:$FIREDIR:$PATH
 ```
 
 Save it.   
-Then execute `$ source ~/.bash_profile` (or `~/.zsh_profile` for MacOS Catalina)   
-  
-Start NetProphet: `$ NetProphet2 -s -f config.json`  
+Then execute `$ source ~/.bash_profile` (or `~/.zsh_profile` for MacOS Catalina).
