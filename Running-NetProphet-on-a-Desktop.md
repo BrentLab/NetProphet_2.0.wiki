@@ -1,4 +1,4 @@
-Let's run NetProphet 2.0 in serial processing mode using `-s` flag (for serial). Execute this in command line:
+Let's run NetProphet 2.0 in serial processing mode on your MacOS or Linux desktop using `-s` flag (for serial). Execute this in command line:
 
 ```
 $ cd ${NETPROPHET2_DIR}
