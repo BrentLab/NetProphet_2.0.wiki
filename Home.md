@@ -11,7 +11,7 @@ This wiki will help you setup and run NetProphet2 on your local machine (Mac or 
   1.3 [[Installing on Linux Cluster using Conda|Installing NetProphet on Linux Cluster]]
 2. Preparation   
   2.1 [[Activating/Disabling NetProphet Environment|Activating and Deactivating NetProphet Environment]]  
-  2.2 [[Preparing Your Input and config.json|Preparing your input and config.json]]
+  2.2 [[Preparing Input Data and config.json|Preparing Input Data and config.json]]
 3. Execution  
   3.1 [[Running NetProphet on a Desktop|Running NetProphet on a Desktop]]  
   3.2 [[Running NetProphet on a Cluster|Running NetProphet on a Cluster]]  
