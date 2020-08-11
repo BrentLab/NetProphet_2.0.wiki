@@ -3,13 +3,15 @@ NetProphet requires a collection of input files. Please process your input data 
 
 FILE/DIRECTORY | DESCRITPION
 --- | ---
-FILENAME_EXPRESSION_DATA | A matrix of the log2 fold-change expression values in the samples with respect to those in wildtype. Rows represent genes, columns represent samples/conditions, i.e. the matrix dimension is number of genes x number of samples.
-FILENAME_DE_ADJMTR | A adjacency matrix of the interactions between regualtors and target genes, which are calculated via differential expression analysis. The rows represent regulators/TFs and the columns represent genes, i.e. the matrix dimension is number of regulators x number of target genes. For each possible interaction between regulator i (Ri) and target gene j (Tj), set entry Mij to the signed logged differential expression significance of Tj when Ri is perturbed. If Ri has not been perturbed, then set Mij = 0 for all j. See the following **Calculate differential expression matrix** for details.
+FILENAME_EXPRESSION_DATA | A matrix of the log2 fold-change expression values in the samples with respect to those in wild type or control. Rows represent genes, columns represent samples/conditions, i.e. the matrix dimension is number of genes x number of samples.
+FILENAME_DE_ADJMTR | A adjacency matrix of the interactions between regulators and target genes, which are calculated via differential expression analysis. The rows represent regulators/TFs and the columns represent genes, i.e. the matrix dimension is number of regulators x number of target genes. For each possible interaction between regulator i (Ri) and target gene j (Tj), set entry Mij to the signed logged differential expression significance of Tj when Ri is perturbed. If Ri has not been perturbed, then set Mij = 0 for all j. See the following **Calculate differential expression matrix** for details.
 FILENAME_GENES | A list of gene names. Capitalized systematic names are recommended.
 FILENAME_REGULATORS | A list of gene names that encode transcription factors (TFs). These regulators must be included in the list of gene names. The regulator names should have the same naming scheme as the gene names. 
 FILENAME_SAMPLE_CONDITIONS | A list of samples/conditions. If a gene was perturbed in a condition, set the condition name as the gene name; otherwise, set as any identifier without space delimiter.
-FILENAME_PROMOTERS | The promoter sequences of the target genes in Fasta format. The header of each promter is the gene name only.
+FILENAME_PROMOTERS | The promoter sequences of the target genes in fasta format. The header of each promoter is the gene name only.
 DIR_DBD_PID | A directory of the percent identities (PIDs) between the DNA binding domains (DBDs). Each file is titled as the name of the regulator associated with a DBD. There are two columns in the file: each entry of the first column is the regulator name associated with other DBDs, and the entry of the second column is the corresponding PID calculated beforehand. See the following **Calculate percent identities of TFs' DNA-binding domains** for details.
+
+> NOTE: The example input data provided in this repo is used for mapping a small Yeast subnetwork. Visit http://mblab.wustl.edu/software.html for the resources for mapping whole TF network in yeast and fruit fly.
 
 ### 2. Calculate differential expression matrix
 
@@ -34,7 +36,7 @@ See supplemental package at https://github.com/yiming-kang/DBD_PercentIdentity_C
 PARAMETER | DESCRITPION
 --- | ---
 PROMOTER_LENGTH | The length of your promoter definition in bp.
-MOTIF_THRESHOLD | The threshold on the robustness score calculated in FIRE's jack-knife valdiation. Choose a value between 16 (default) and 20. NetProphet 2.0 paper used the threshold of 20. 
+MOTIF_THRESHOLD | The threshold on the robustness score calculated in FIRE's jack-knife validation. Choose a value between 16 (default) and 20. NetProphet 2.0 paper used the threshold of 20. 
 
 ### 5. Set up config.json 
 Here, let's configure your input data, parameters, and output path in `config.json`. All required input files are in directory `RESOURCES/`, and the output network file is in directory `OUTPUT/`.
