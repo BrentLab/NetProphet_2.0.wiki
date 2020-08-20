@@ -40,6 +40,7 @@ b. Install MEME library:
 ```
 $ cd $NETPROPHET2_DIR/SRC/
 $ mkdir -p meme/
+$ wget http://meme-suite.org/meme-software/5.1.0/meme-5.1.0.tar.gz
 $ tar zxf meme-5.1.0.tar.gz
 $ cd meme-5.1.0
 $ ./configure --prefix=${NETPROPHET2_DIR}/SRC/meme --with-url=http://meme-suite.org/ --enable-build-libxml2 --enable-build-libxslt 
