@@ -38,7 +38,7 @@ FIREDIR=$NETPROPHET2_DIR/SRC/FIRE-1.1a/
 export PATH=${NETPROPHET2_DIR}:${MEME_BIN}:${MEME_LIB}:${FIREDIR}:${PATH}
 ```
 Save it.   
-Then execute `$ source ~/.profile`.   
+Then update your bash profile by `$ source ~/.profile`.   
 
 ### 5. Install dependencies  
 a. Install FIRE library:  
