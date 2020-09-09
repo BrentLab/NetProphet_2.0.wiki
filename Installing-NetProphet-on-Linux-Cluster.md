@@ -37,6 +37,8 @@ MEME_LIB=$NETPROPHET2_DIR/SRC/meme/libexec/meme-5.1.0
 FIREDIR=$NETPROPHET2_DIR/SRC/FIRE-1.1a/  
 export PATH=${NETPROPHET2_DIR}:${MEME_BIN}:${MEME_LIB}:${FIREDIR}:${PATH}
 ```
+Save it.   
+Then execute `$ source ~/.profile`.   
 
 ### 5. Install dependencies  
 a. Install FIRE library:  
@@ -84,8 +86,3 @@ $ R CMD INSTALL Rmpi_0.6-3.tar.gz --lib=<your_path_to_R_lib> --configure.args=" 
   --with‌​-Rmpi-type=OPENMPI \\
   --with-Rmpi-include=<your_path_to_mpi_lib>" \\ # For example, use --with-Rmpi-include=/opt/apps/openmpi/1.8.8/include/
 ``` 
-  
-
-
-Save it.   
-Then execute `$ source ~/.profile`.   
