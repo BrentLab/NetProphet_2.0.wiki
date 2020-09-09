@@ -82,7 +82,7 @@ $ make install
 $ cd $NETPROPHET2_DIR/SRC/R_pkgs 
 $ R CMD INSTALL BayesTree_0.3-1.3.tar.gz  
 $ R CMD INSTALL lars_0.9-8.tar.gz
-$ R CMD INSTALL Rmpi_0.6-3.tar.gz --lib=<your_path_to_R_lib> --configure.args="  \\
+$ R CMD INSTALL Rmpi_0.6-3.tar.gz --lib=<your_path_to_R_lib> --configure-args="  \\
   --with‌​-Rmpi-type=OPENMPI \\
   --with-Rmpi-include=<your_path_to_mpi_lib>" \\ # For example, use --with-Rmpi-include=/opt/apps/openmpi/1.8.8/include/
 ``` 
