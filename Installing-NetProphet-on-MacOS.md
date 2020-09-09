@@ -40,7 +40,19 @@ $ brew install gawk
 $ brew install pcre
 ```
 
-### 5. Install dependencies  
+### 5. Setup Environment variables:  
+Open `~/.profile` (or `~/.zsh_profile` for MacOS Catalina) and add the following:  
+```bash
+NETPROPHET2_DIR=<your_path_to_NetProphet_2.0_dir>    
+MEME_BIN=$NETPROPHET2_DIR/SRC/meme/bin  
+MEME_LIB=$NETPROPHET2_DIR/SRC/meme/libexec/meme-5.1.0  
+FIREDIR=$NETPROPHET2_DIR/SRC/FIRE-1.1a/  
+export PATH=${NETPROPHET2_DIR}:${MEME_BIN}:${MEME_LIB}:${FIREDIR}:${PATH}
+```
+Save it.   
+Then update your bash profile by `$ source ~/.profile` (or `~/.zsh_profile` for MacOS Catalina).
+
+### 6. Install dependencies  
 a. Install gfortran-6.1.pkg from: https://cloud.r-project.org/bin/macosx/tools/gfortran-6.1.pkg  
 b. Install FIRE library:  
 ```
@@ -64,26 +76,9 @@ $ make test
 $ make install
 ```
   
-### 6. Install custom R packages:  
+### 7. Install custom R packages:  
 ```
 $ cd $NETPROPHET2_DIR/SRC/R_pkgs 
 $ R CMD INSTALL BayesTree_0.3-1.3.tar.gz  
 $ R CMD INSTALL lars_0.9-8.tar.gz
 ``` 
-  
-### 7. Setup Environment variables:  
-Open `~/.bash_profile` (or `~/.zsh_profile` for MacOS Catalina) and add the following:  
-```bash
-NETPROPHET2_DIR=[your path to NetProphet_2.0 dir]  
-export NETPROPHET2_DIR  
-MEME_BIN=$NETPROPHET2_DIR/SRC/meme/bin  
-export MEME_BIN
-MEME_LIB=$NETPROPHET2_DIR/SRC/meme/libexec/meme-5.1.0  
-export MEME_LIB
-FIREDIR=$NETPROPHET2_DIR/SRC/FIRE-1.1a/  
-export FIREDIR
-export PATH=$NETPROPHET2_DIR:$MEME_BIN:$MEME_LIB:$FIREDIR:$PATH
-```
-
-Save it.   
-Then execute `$ source ~/.bash_profile` (or `~/.zsh_profile` for MacOS Catalina).
